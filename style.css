@@ -1,0 +1,141 @@
+/* ===== RESET & BASE ===== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ /* body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+ background-image: url('https://i.pinimg.com/1200x/41/f3/55/41f3550288d9d36937f306995f9fca2b.jpg'); 
+  background-size: cover;    
+  background-position: center;  
+  background-repeat: no-repeat; 
+}  */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background-image: url('https://i.pinimg.com/1200x/41/f3/55/41f3550288d9d36937f306995f9fca2b.jpg'); 
+
+   background-size: cover;
+ background-position: center; 
+  background-repeat: no-repeat; 
+
+  display: flex;
+  justify-content: center; 
+   align-items : center;
+ }
+
+/* ===== CONTAINER ===== */
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+/* Back / Secondary buttons */
+button:last-child {
+  background: #607d8b;
+}
+
+button:last-child:hover {
+  background: #546e7a;
+}
+
+/* ===== TO-DO LIST ===== */
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 8px;
+  background: #f5f5f5;
+  border-radius: 6px;
+}
+
+.list-item button {
+  width: auto;
+  padding: 5px 10px;
+  background: #e53935;
+}
+
+.list-item button:hover {
+  background: #d32f2f;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ===== QUIZ OPTIONS ===== */
+#options button {
+  background: #2196f3;
+}
+
+#options button:hover {
+  background: #1e88e5;
+}
+
+/* ===== TEXT ===== */
+p {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 15px;
+  color: #444;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .container {
+    margin: 20px auto;
+    padding: 20px;
+  }
+}
